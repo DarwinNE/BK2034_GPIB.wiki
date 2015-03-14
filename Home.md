@@ -28,27 +28,6 @@ or can be plotted in a graphical way on the screen of the BK 2034 itself.
 It is also possible to choose a file where to write the results.
 
 The following options are available:
-Third-octave analysis with B&K 2034 via GPIB
-
-Davide Bucci, 2015
-
-This software communicates with a Bruel&Kjaer 2034 double channel FFT
-spectrum analyzer to perform 1/3 of octave analysis of an input signal
-The 2034 acquires 801 points for each FFT spectrum, so to cover the
-whole audio range, the spectrum should be acquired twice. The first
-time, this is done in a band from 0 Hz to 800 Hz and the second time
-the higher frequency limit is increased to 25.6 kHz.
-The measurement is done by considering that a Power Spectral Density is
-acquired by the instrument. This means that the signal acquired has its
-power spectral density which is larger of the FFT bands of the instrument.
-In other words, this works correctly when using a pink or white noise,
-but not a signal having a line spectrum.
-
-The output can be written on the screen of the PC running this utility,
-or can be plotted in a graphical way on the screen of the BK 2034 itself.
-It is also possible to choose a file where to write the results.
-
-The following options are available:
 
 `   -h     Show this help`
 
